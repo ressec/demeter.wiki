@@ -1,4 +1,4 @@
-The purpose of this article is to provide a detailed procedure explaining how to deploy project artefacts (snapshots & releases) to a **Nexus** Maven repository using the **Travis** CI platform.
+The purpose of this article is to provide a detailed procedure explaining how to deploy project artifacts (snapshots & releases) to a **Nexus** Maven repository using the **Travis** CI platform.
 
 ### Note(s):
 
@@ -70,8 +70,8 @@ Go to your **Travis** account settings page and create two environment variables
 
 URL to **Travis** settings is something like that: https://travis-ci.org/ressec/demeter/settings
 
-* **CI_DEPLOY_USERNAME** _(you can allow to display the value in the logs)_
-* **CI_DEPLOY_PASSWORD** _(DO NOT allow to display the value in the logs)_
+* **CI_DEPLOY_USERNAME** ... (__Put the user name in plain text__).
+* **CI_DEPLOY_PASSWORD** ... (__Put the password in plain text__). 
 
 ### Step #4 - Travis YAML file
 
