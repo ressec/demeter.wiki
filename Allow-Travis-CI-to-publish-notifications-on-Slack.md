@@ -21,6 +21,6 @@ Go and edit your **.travis.yml** file for the repository you want to do the inte
       - heliosphere-team:<token>#random
 
 ## 3. Encrypting your credentials:
-Run the following command...
+Run the following command in a terminal window:
 
-    travis encrypt "heliosphere-team:<token>" --add notifications.slack
+    travis encrypt -r <owner>/<repo_name> "heliosphere-team:<token>" --add notifications.slack
